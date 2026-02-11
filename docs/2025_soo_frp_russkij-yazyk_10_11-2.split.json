@@ -1,0 +1,60 @@
+{
+  "input_path": "docs/2025_soo_frp_russkij-yazyk_10_11-2.pdf",
+  "output_dir": "docs",
+  "default_regex_flags": [
+    "IGNORECASE",
+    "MULTILINE",
+    "DOTALL"
+  ],
+  "global_cleanup_regexes": [
+    "^\\s*Федеральная рабочая программа\\s*\\|\\s*Русский язык\\.\\s*10.?11\\s+классы\\s*$",
+    "^\\s*\\(базовый уровень\\)\\s*$",
+    "^\\s*\\d+\\s*$"
+  ],
+  "sections": [
+    {
+      "name": "soderzhanie_obucheniya_10_klass",
+      "title": "СОДЕРЖАНИЕ ОБУЧЕНИЯ для 10 класса",
+      "output_md": "2025_soo_ru_soderzhanie_obucheniya_10.md",
+      "page_range": {
+        "start": 7,
+        "end": 10
+      },
+      "start_regex": "СОДЕРЖАНИЕ\\s+ОБУЧЕНИЯ\\s+10\\s+КЛАСС",
+      "end_regex": "\\b11\\s+КЛАСС\\b"
+    },
+    {
+      "name": "soderzhanie_obucheniya_11_klass",
+      "title": "СОДЕРЖАНИЕ ОБУЧЕНИЯ для 11 класса",
+      "output_md": "2025_soo_ru_soderzhanie_obucheniya_11.md",
+      "page_range": {
+        "start": 10,
+        "end": 12
+      },
+      "start_regex": "\\b11\\s+КЛАСС\\b",
+      "end_regex": "ПЛАНИРУЕМЫЕ\\s+РЕЗУЛЬТАТЫ\\s+ОСВОЕНИЯ\\s+ПРОГРАММЫ"
+    },
+    {
+      "name": "predmetnye_rezultaty_10_klass",
+      "title": "ПРЕДМЕТНЫЕ РЕЗУЛЬТАТЫ в 10 классе",
+      "output_md": "2025_soo_ru_predmetnye_rezultaty_10.md",
+      "page_range": {
+        "start": 18,
+        "end": 21
+      },
+      "start_regex": "ПРЕДМЕТНЫЕ\\s+РЕЗУЛЬТАТЫ[\\s\\S]*?К\\s+концу\\s+обучения\\s+в\\s+10\\s+классе",
+      "end_regex": "К\\s+концу\\s+обучения\\s+в\\s+11\\s+классе"
+    },
+    {
+      "name": "predmetnye_rezultaty_11_klass",
+      "title": "ПРЕДМЕТНЫЕ РЕЗУЛЬТАТЫ в 11 классе",
+      "output_md": "2025_soo_ru_predmetnye_rezultaty_11.md",
+      "page_range": {
+        "start": 21,
+        "end": 23
+      },
+      "start_regex": "К\\s+концу\\s+обучения\\s+в\\s+11\\s+классе",
+      "end_regex": "ТЕМАТИЧЕСКОЕ\\s+ПЛАНИРОВАНИЕ"
+    }
+  ]
+}
